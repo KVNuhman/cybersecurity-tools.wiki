@@ -1,5 +1,5 @@
-# Information Gathering Tools
-## I. NMAP
+# I. Information Gathering Tools
+## 1. NMAP
 
 High level summary
 > Nmap is a popular open-source tool used for network exploration, management, and security auditing. It is designed to scan IP addresses and ports in a 
@@ -31,7 +31,7 @@ Methodologies
 ![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/e1e07e9a-40b8-4def-ace9-83e9564cc400)
 
 
-## II. Netcat
+## 2. Netcat
 High-Level Summary
 > Netcat functions as a back-end tool that allows for port scanning and port listening. In addition, you can actually transfer files directly through Netcat or use it as a backdoor into other networked systems
 
@@ -54,7 +54,7 @@ Methodologies
 ![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/a6b874ab-fd94-4d64-bc45-0e9e8d97fa5e)
 
 
-# Dmitry
+# 3. Dmitry
 
 High-Level Summary
 > Dmitry is a tool that quickly gathers basic information about a website or domain, like who owns it, what servers it uses, and related details, helping security professionals in early stages of investigation.
@@ -70,6 +70,38 @@ Recommendations
 ![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/9ef267a1-4f38-466a-9d4a-757254ddf465)
 
 `dmitry -s google.com` : Dmitry will conduct a more extensive analysis, which may include additional domain-related details such as subdomains, network infrastructure, and other relevant information. This goes beyond the basic WHOIS lookup and provides a more in-depth view of the target domain
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/a3f6fd94-e9f5-4710-8080-d69527940f5b)
+
+`dmitry -e amrita.edu` : Performs a search for possible email addresses.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/364f26a9-3802-4b15-8e9d-9972ec567f1b)
+
+# II. Vulnerability Analysis Tools
+
+## 1. Legion
+
+High-Level Summary
+> Legion tool is a super-extensible and semi-automated network penetration testing framework. GUI with panels and a long list of options that allow pentesters to quickly find and exploit attack vectors on hosts. It has the feature of real-time auto-saving of project results and tasks. Legion also provides services like Automatic recon and scanning with NMAP, whataweb, sslyzer, Vulners, webslayer, SMBenum, dirbuster, nikto, Hydra, and almost 100 auto-scheduled scripts are added to it. Modular functionality of Legion Tool allows users to easily customize Legion. 
+
+Recommendation
+> Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration).
+
+Methodologies
+> Its free utility tool available in Kali Linux which is GUI Based and also we can customize it.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/fde90820-e7f8-4aa4-9fad-29fb647f402f)
+
+Ip address or url can be used to check for vulnerabilities
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/7fb49249-ba1c-415f-958d-c0d010eb079e)
+
+Several tools will be used for information gathering and find out the CVEs(Common Vulnerability and exposure of the url or ip address)
+
+A picture captured by the screenshot tool
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/217a58b6-4efb-4298-a1ba-7a2c51ca687f)
+
+
 
 
 
