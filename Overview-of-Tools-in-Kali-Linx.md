@@ -1,5 +1,5 @@
-## Information Gathering Tools
-### I. NMAP
+# Information Gathering Tools
+## I. NMAP
 
 High level summary
 > Nmap is a popular open-source tool used for network exploration, management, and security auditing. It is designed to scan IP addresses and ports in a 
@@ -11,10 +11,70 @@ Recommendation
 > * Targeted scanning: Avoid indiscriminate scanning of networks. Customize scans based on specific requirements, such as scanning specific ports or targeting a subset of hosts.
 > * Data protection: When scanning networks, be cautious not to expose sensitive information. Ensure that the data collected is protected and used only for its intended purpose.
 
-### Methodologies
+Methodologies
 > It's a free tool available in Kali Linux.
 
 `nmap 192.168.1.0/24` : This enables us to scan all the host in the network and see which are the ones up and running.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/3004b51b-dfbe-4aad-8695-2dc445e8e8d4)
+
+`nmap -sn 192.168.1.100`: Used to perform a ping scan (also known as a "ping sweep") on the specified IP address range.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/5f9c92bb-7a6c-47eb-aac9-d7b1b3f503b6)
+
+`nmap -sV 192.168.1.100` : This flag is used to probe open ports and determine the service/version information
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/9defb807-7cb9-4f9f-b40e-da54a5d260a5)
+
+`sudo nmap -O 192.168.1.100` : It used to perform OS fingerprinting on the specified IP address.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/e1e07e9a-40b8-4def-ace9-83e9564cc400)
+
+
+## II. Netcat
+High-Level Summary
+> Netcat functions as a back-end tool that allows for port scanning and port listening. In addition, you can actually transfer files directly through Netcat or use it as a backdoor into other networked systems
+
+Recommendations
+> * Get Permission : Always get permission before using Netcat on any system or network.
+> * Use Encryption : Prefer secure protocols like SSH to keep communications encrypted.
+> * Mind Firewalls : Respect firewall rules on both client and server sides to avoid security alerts.
+> * Document Activities : Document why and how you're using Netcat, and be aware that activities may be logged.
+> * Be Careful with Daemons : Avoid running Netcat as a daemon unless necessary, as it can pose security risks.
+> * Secure File Transfers : Verify sources and destinations when using Netcat for file transfers.
+> * Limit Listening : Limit Netcat listening to specific IPs or networks instead of all interfaces.
+> * Keep Software Updated : Keep Netcat updated to fix bugs and address security issues.
+> * Know Network Ownership : Understand who owns the network and ensure you have the right to test it.
+> * Educate Team : Educate your team about Netcat's proper usage and potential risks.
+> * Consider Alternatives : For specific tasks, consider using more secure alternatives like SSH.
+
+Methodologies
+> Netcat methodologies include port scanning, listening on ports, file transfer, chat, remote shell, banner grabbing, and custom scripting for targeted tests
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/a6b874ab-fd94-4d64-bc45-0e9e8d97fa5e)
+
+
+# Dmitry
+
+## High-Level Summary
+> Dmitry is a tool that quickly gathers basic information about a website or domain, like who owns it, what servers it uses, and related details, helping security professionals in early stages of investigation.
+
+## Recommendations
+> Information Gathering Tool through which we can get all basic required information of it
+
+## Methodologies
+> In Kali Linux only it is pre defined tool which can be used for Information Gathering Scope of this Tool is to scan possible subdomains, email addresses, tcp port scan of a host, lookup on the IP address of a host.
+
+`dmirty -i google.com` : Dmitry will perform various queries and lookups to collect information about the domain "google.com." The gathered information may include WHOIS data, DNS details, network-related information, and more.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/9ef267a1-4f38-466a-9d4a-757254ddf465)
+
+`dmitry -s google.com` : Dmitry will conduct a more extensive analysis, which may include additional domain-related details such as subdomains, network infrastructure, and other relevant information. This goes beyond the basic WHOIS lookup and provides a more in-depth view of the target domain
+
+
+
+
+
  
 
 
