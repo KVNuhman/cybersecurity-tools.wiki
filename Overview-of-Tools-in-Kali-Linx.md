@@ -56,13 +56,13 @@ Methodologies
 
 # Dmitry
 
-## High-Level Summary
+High-Level Summary
 > Dmitry is a tool that quickly gathers basic information about a website or domain, like who owns it, what servers it uses, and related details, helping security professionals in early stages of investigation.
 
-## Recommendations
+Recommendations
 > Information Gathering Tool through which we can get all basic required information of it
 
-## Methodologies
+ Methodologies
 > In Kali Linux only it is pre defined tool which can be used for Information Gathering Scope of this Tool is to scan possible subdomains, email addresses, tcp port scan of a host, lookup on the IP address of a host.
 
 `dmirty -i google.com` : Dmitry will perform various queries and lookups to collect information about the domain "google.com." The gathered information may include WHOIS data, DNS details, network-related information, and more.
