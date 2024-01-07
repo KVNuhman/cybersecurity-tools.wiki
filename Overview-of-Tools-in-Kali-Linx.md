@@ -114,6 +114,31 @@ Methodologies
 
 `nikto -h amrita.edu` : Nikto performs a web server scan on the domain "amrita.edu," conducting various tests to identify potential vulnerabilities, outdated software, misconfigurations, and security risks associated with the web server hosted at that domain. The scan results provide valuable information to assess and improve the security posture of the web server.
 
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/2ca6d32f-cc95-4a5a-89c7-a996388dfab4)
+
+`nikto -h google.com -p 80` : Nikto performs a web server scan on "google.com" specifically targeting port 80. Nikto will analyze the web server on port 80 for potential vulnerabilities, misconfigurations, and security risks, providing a detailed report of its findings.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/77785b61-4d57-4b7c-ae00-468dafcff514)
+
+## 2. Lynis
+
+High-Level Summary
+> Lynis is a security auditing tool for Linux systems, including Kali Linux, that scans for vulnerabilities, provides compliance checks, and offers recommendations for system hardening through detailed reports.
+
+Recommendations
+> Regularly run Lynis, address identified vulnerabilities and implement recommended hardening measures to ensure ongoing security compliance on your Linux system.
+
+Methodologies
+> Lynis utilizes a combination of methodologies for security auditing, including vulnerability scanning, compliance checks based on industry standards, and the evaluation of system configurations to provide actionable recommendations for system hardening.
+
+`lynis audit system -Q` : The lynis audit system -Q command is used to perform a quick system audit with Lynis, focusing on essential checks. The -Q option stands for "Quick Audit," and it is designed to provide a faster overview of the system's security status with less detailed output compared to a full audit.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/35b13824-82bc-40a5-b81c-e0a14d5fbe6e)
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/e5b7399f-0261-40b5-b8f5-1d92ebf0492f)
+
+
+
 
 
 
