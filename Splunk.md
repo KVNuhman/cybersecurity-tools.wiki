@@ -42,11 +42,14 @@
 ### Configure Splunk Forwarder
 ![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/1be978fb-fc17-43e6-af5e-91e25a7dfbbb)
 
-
-## Configure Splunk Forwarder
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/5be948f3-12e5-469c-b82e-b47c0552e30f)
 
 
 ## Send Logs to Splunk Enterprise 
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/0ee43cc7-b970-4c74-b694-b06b5f43832b)
+
+
 
 # Splunk Overview
 
