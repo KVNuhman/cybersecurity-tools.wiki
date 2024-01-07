@@ -1,0 +1,48 @@
+# Splunk Architecture Overview
+
+## Installation and Setup
+* Understand the Architecture of Splunk and Installation Process:
+   * Familiarize yourself with Splunk's architecture and follow the installation process.
+* Setup Collector and Forwarder:
+   * Implement the setup of collectors and forwarders to facilitate data collection.
+* Ensure Log Accumulation in Splunk:
+   * Verify that logs are successfully accumulated in Splunk.
+* Dashboard Field Familiarization:
+   * Gain a comprehensive understanding of the fields within the Splunk dashboard.
+
+## Splunk Architecture Components
+* Data Collection:
+  * Splunk efficiently gathers data from diverse sources such as servers, network devices, applications, and sensors. This is achieved through the utilization of agents and connectors.
+
+* Data Indexing:
+  * Collected data undergoes indexing and is stored in Splunk's proprietary format. The indexing process involves breaking down data into events, extracting fields, and creating an index for each field.
+
+* Search and Analysis:
+  * Splunk boasts a robust search and analysis engine, enabling users to query indexed data using SPL (Splunk Processing Language). Users can perform ad-hoc searches or save them as dashboards and alerts for future reference.
+
+* Visualization:
+  * Splunk provides diverse visualization options, including charts, graphs, and tables. Users can effectively comprehend and analyze their data, with customization options available for tailoring visualizations to specific requirements.
+
+* Deployment Options:
+  * Splunk offers versatile deployment options, supporting on-premises, cloud-based, or hybrid setups. Splunk Enterprise can be deployed as a single instance or as part of a distributed environment with multiple indexers, search heads, and forwarders.
+
+### Installing Splunk Forwarder in Kali
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/8e858559-bb19-4398-9402-63bb2df0c873)
+
+# Splunk Forwarding Configuration
+
+## Obtain Splunk Enterprise IP and Port
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/3478705d-c04e-4752-8f8a-0f5a3fefe322)
+
+## Manage Apps in Splunk Enterprise
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/7b76b72f-2e09-4ff1-aadc-cf0e6441ab69)
+
+### Configure Splunk Forwarder
+
+
+## Configure Splunk Forwarder
+
+
+## Send Logs to Splunk Enterprise 
