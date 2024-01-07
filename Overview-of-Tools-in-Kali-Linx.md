@@ -172,6 +172,17 @@ Methodology
 
 
 
+## 3. WhatWeb
+
+High-Level Summary
+> WhatWeb identifies websites. It recognizes web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices..
+
+Recommendations
+> WhatWeb is recommended for use in situations where there's a need for quick and automated identification of web technologies and frameworks utilized by a given website.
+
+Methodology
+> This tool can identify and recognize all the web technologies available on the target website. This tool can identify technologies used by websites such as blogging, content management system, all JavaScript libraries. 
+
 
 
 
