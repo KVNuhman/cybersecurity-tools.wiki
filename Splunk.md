@@ -49,6 +49,11 @@
 
 ![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/0ee43cc7-b970-4c74-b694-b06b5f43832b)
 
+Port forwarding is successful
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/1407a72e-666a-4abc-9ece-956c4305aeba)
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/e6a492f8-9d2c-4805-b0f4-0f327960b68f)
 
 
 # Splunk Overview
