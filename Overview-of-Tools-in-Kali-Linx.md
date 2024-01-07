@@ -137,9 +137,9 @@ Methodologies
 
 ![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/e5b7399f-0261-40b5-b8f5-1d92ebf0492f)
 
+# III. Web Application Analysis Tools in kali Linux
 
-
-
+## 1. 
 
 
 
