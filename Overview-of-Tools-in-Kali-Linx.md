@@ -139,7 +139,39 @@ Methodologies
 
 # III. Web Application Analysis Tools in kali Linux
 
-## 1. 
+## 1. Burp Suite
+
+High-Level Summary
+> Burp Suite is a cybersecurity tool designed for web application security testing. It is help in finds bugs in the websites and is gui based tool. There are 3 additions of burp suite
+> * Burp suite community (Free)
+> * Burp suite professional
+> * Burp suite Enterprise
+
+Recommendation
+> It is used to perform security testing in web application and also finding exploits in that surface.
+
+Methodology
+> It contain many features some them are
+> * Proxy: Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
+> * Intruder: Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
+
+Burp suite is set up so that we are able to intercept the requests and manipulate them accordingly.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/1e505a62-0f5b-409e-9545-0b8b11fd6c13)
+
+## 2. Wpscan
+
+High-Level Summary
+> WordPress is known to have many flaws and vulnerabilities. WPScan will scan the WordPress website for its version, plugins, users and also has an in-built password cracker.
+
+Recommendations
+> This Tool is majorly used in port scanning and security auditing.
+
+Methodology
+> Its free utility tool available in kali Linux.
+
+
+
 
 
 
