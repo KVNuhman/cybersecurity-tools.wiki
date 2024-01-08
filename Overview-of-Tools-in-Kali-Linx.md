@@ -429,6 +429,7 @@ Methodologies
 > The web attack module is a unique way of utilizing multiple web-based attacks in order to compromise the intended victim. This module is used by performing phishing attacks against the victim if they click the link. There is a wide variety of attacks that can occur once they click a link.
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/db36273b-de58-4874-8086-b5ec9b1e248e)
 
+# XII. Forensic Tools in Kali Linux
 
 ## 1. BinWalk
 
