@@ -36,3 +36,22 @@ Search splunk language contain 5 component’s a. search term - Foundation of se
 7. What are knowledge objects? 
 It is tools that help you discover and analyse the data, will be grouped in 5 categories . a.Data Interpretation b.Data classifications c.Data Enrichment d.Data Normalisation e.Data Model Knowleage object is use full for several reasons it can be create by one user and share with other user with permission granted. It is powerful tool for your deployment Data Interpretation - Fields
 
+![image](https://github.com/KVNuhman/cybersecurity-tools/assets/46161259/b7d71604-e0a7-464c-a380-75dcace32e1d)
+
+![image](https://github.com/KVNuhman/cybersecurity-tools/assets/46161259/3af2a2d7-d898-4c39-b7c2-99b84d9c62a9)
+
+8. Creating Reports Customize the report using visualization trick and statistics charts
+
+![image](https://github.com/KVNuhman/cybersecurity-tools/assets/46161259/7a8d6355-6db8-4448-a225-ba01f3e3fdc4)
+
+ 9. Creating Dashboards Creating new dashboard for User
+
+![image](https://github.com/KVNuhman/cybersecurity-tools/assets/46161259/a001ea8d-3140-4466-a13c-a3a7f96a037b)
+
+10. Dashboard Studio Classic Dashboard
+
+![image](https://github.com/KVNuhman/cybersecurity-tools/assets/46161259/5f31a268-447a-46a4-8a94-d51fde838a7b)
+
+![image](https://github.com/KVNuhman/cybersecurity-tools/assets/46161259/bf1ddda5-8ffd-4094-9f98-c2263d310572)
+
+
