@@ -38,8 +38,6 @@ Then we perform the ARP poisoning attack
 ![WhatsApp Image 2024-01-29 at 23 10 14_c760f3e2](https://github.com/KVNuhman/cyber-tools/assets/46161259/cc74b798-8e94-49fa-8e04-5686725efb0f)
 
 
-### Splunk Logs
-![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/dc4b46be-fbf2-4ec9-abe9-7459360862de)
 
 > When analyze the Splunk reports we can see that http request was successful but there was no sign of showing ARP spoof.
 
