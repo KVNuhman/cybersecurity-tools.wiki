@@ -5,7 +5,7 @@
 > Ettercap is a comprehensive, open-source network security tool used for analyzing, monitoring, and manipulating network traffic in a computer network. Originally developed for Unix-like operating systems, it has since been adapted for Windows as well. Ettercap operates as a man-in-the-middle (MITM) attack tool, allowing cybersecurity professionals, penetration testers, and ethical hackers to inspect and modify data as it passes through a network.
 
 ### Familiarization with tool
-> ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/491abb70-d5fe-4240-9677-c4a01c144c15)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/491abb70-d5fe-4240-9677-c4a01c144c15)
 > So here we set the interface on which have to start sniffing and related attacks. Then we start sniffing on the interface.
 
 ## ARP SPOOFING
@@ -20,42 +20,53 @@ Using the Arp-spoof detecting software.
 
 ### PERFORMING THE ATTACK
 > First we discover all the hosts and choose the target on which we want to perform ARP spoofing attack.
+
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f9404098-7996-4361-98de-e1e600fdba59)
-To find the Victim gateway.
+
+> To find the Victim gateway.
+
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/3a09d031-7f9b-4225-9002-4d00d5baf917)
-So here the target is 192.168.21.128 and the target gateway is 192.168.21.2
+
+> So here the target is 192.168.21.128 and the target gateway is 192.168.21.2
 Then we perform the ARP poisoning attack
+
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/cd39e571-0c55-4144-9b89-2e0b436c9c93)
-Now we can see that we are able to see the traffic. So our attack is successful.
+
+> Now we can see that we are able to see the traffic. So our attack is successful.
+
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/1e972f0c-4363-4467-a57b-4d3543e2fe6f)
 
 ### Splunk Logs
-> ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/dc4b46be-fbf2-4ec9-abe9-7459360862de)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/dc4b46be-fbf2-4ec9-abe9-7459360862de)
 
->When analyze the Splunk reports we can see that http request was successful but there was no sign of showing ARP spoof.
+> When analyze the Splunk reports we can see that http request was successful but there was no sign of showing ARP spoof.
 
 ## DNS SPOOFING
 > In a DNS spoofing attack, the attacker exploits vulnerabilities in the DNS resolution process to provide false information to a DNS resolver, which is responsible for translating domain names into IP addresses. The goal of DNS spoofing is to redirect users to a fraudulent website or to intercept sensitive information.
 
 ### CAUSE OF ATTACK
 > 1. Weaknesses in DNS Protocol: The DNS protocol itself can have vulnerabilities that attackers exploit. For example, if the DNS messages are not adequately protected, an attacker might inject false DNS responses into the system.
-2. Lack of DNS Security Extensions (DNSSEC): DNSSEC is a suite of extensions to DNS designed to add an additional layer of security by signing DNS data with cryptographic signatures. If DNSSEC is not implemented or configured incorrectly, it can leave the DNS system susceptible to spoofing attacks.
+> 2. Lack of DNS Security Extensions (DNSSEC): DNSSEC is a suite of extensions to DNS designed to add an additional layer of security by signing DNS data with cryptographic signatures. If DNSSEC is not implemented or configured incorrectly, it can leave the DNS system susceptible to spoofing attacks.
 
 ### PREVENTION
 > To prevent DNS spoofing, organizations and individuals should implement several key measures. Firstly, deploy DNS Security Extensions (DNSSEC) to authenticate and verify the integrity of DNS data through cryptographic signatures. Additionally, configure DNS resolvers to limit open access, ensuring they respond only to authoritative queries.
 
 ### PERFORMING THE ATTACK
-> So to perform the attack we will be using the DNS spoof plugin that is available in Ettercap that we previously used.
+> So to perform the attack we will be using the dns spoof plugin that is available in Ettercap that we previously used. And we also have to modify `/etc/ettercap/etter.conf` file and `/etc/ettercap/etter.dns` to change to perform the dns spoofing attack.
 
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/c4a1eb5e-bcb6-4e03-a9b7-a64f462d5bf8)
 
-uid change
-![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/9678c1ca-3a94-4096-954e-828648a07fe2)
+> we will turn on the redirection and which website we spoof the DNS. So first start the dns spoofing using the plugin in the Ettercap plugins.
 
-ipv4 AND IPV6
-
-dns sppof
-![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/d1dd0d4b-3ecd-4535-b441-c3e8c1e83a32)
-
-activating dns spoof plugin 
 ![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/22659bd6-93dd-4f3f-b4bf-bbfb538cecda)
+
+> So we can see that we have dns_spoof plugin. After starting the dns spoofing we will use Arp poisoning again to make the attack successful. We will add all the gate way as the first target and others host as the second target. Now if we try to navigate to the specified website it should go to Apache server running on the attacker machine.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/dc096df0-ffc4-402f-8c62-a0bd5ff73de6)
+
+> When searched for `www.amrita.edu` the victim is being redirected to a custom Apache server.
+
+### Splunk Logs
+> So we can see in the splunk logs that we were redirected to other website that is a Apache server.
+
 
