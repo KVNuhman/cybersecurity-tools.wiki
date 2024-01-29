@@ -5,8 +5,10 @@
 > Ettercap is a comprehensive, open-source network security tool used for analyzing, monitoring, and manipulating network traffic in a computer network. Originally developed for Unix-like operating systems, it has since been adapted for Windows as well. Ettercap operates as a man-in-the-middle (MITM) attack tool, allowing cybersecurity professionals, penetration testers, and ethical hackers to inspect and modify data as it passes through a network.
 
 ### Familiarization with tool
-![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/491abb70-d5fe-4240-9677-c4a01c144c15)
 > So here we set the interface on which have to start sniffing and related attacks. Then we start sniffing on the interface.
+
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/675f3ac8-3f5a-4da7-9244-7e73ad01c3bb)
+
 
 ## ARP SPOOFING
 > ARP spoofing is the process of linking an attacker’s MAC address with the IP address of a legitimate user on a local area network using fake ARP messages. As a result, data sent by the user to the host IP address is instead transmitted to the attacker.
@@ -21,16 +23,16 @@ Using the Arp-spoof detecting software.
 ### PERFORMING THE ATTACK
 > First we discover all the hosts and choose the target on which we want to perform ARP spoofing attack.
 
-![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f9404098-7996-4361-98de-e1e600fdba59)
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/1d24f2e9-a5cd-4f02-aeb0-c3b563457a5a)
 
 > To find the Victim gateway.
 
-![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/3a09d031-7f9b-4225-9002-4d00d5baf917)
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/708eb37d-f329-4fff-bee6-894e246e3a84)
 
-> So here the target is 192.168.21.128 and the target gateway is 192.168.21.2
+> So here the target is 192.168.213.131 and the target gateway is 192.168.213.2
 Then we perform the ARP poisoning attack
 
-![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/cd39e571-0c55-4144-9b89-2e0b436c9c93)
+![image](https://github.com/KVNuhman/cyber-tools/assets/46161259/b5d6b820-6e10-4734-9937-dd91bedd04ff)
 
 > Now we can see that we are able to see the traffic. So our attack is successful.
 
@@ -68,5 +70,7 @@ Then we perform the ARP poisoning attack
 
 ### Splunk Logs
 > So we can see in the splunk logs that we were redirected to other website that is a Apache server.
+
+![WhatsApp Image 2024-01-29 at 22 37 34_a051090e](https://github.com/KVNuhman/cyber-tools/assets/46161259/bbe65d0b-e6c8-4ac9-a78b-b4a14e1cbb3f)
 
 
